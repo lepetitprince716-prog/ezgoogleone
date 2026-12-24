@@ -29,5 +29,5 @@ gemini-web close [--space <name>]
 | `0` | Success (or `status: "running"` for Deep Research) | Read `--out` or check later |
 | `1` | Runtime/timeout/busy-space error | Read `error` and `next` |
 | `2` | Invalid arguments or model/thinking option not offered | Fix flags from `next` |
-| `3` | Gemini Web DOM changed | Run `gemini-web check` and update selectors |
+| `3` | Gemini Web DOM changed | Run `gemini-web check` and tell the user. Do not edit the driver |
 | `7` | Needs user (sign-in, CAPTCHA, user-held space) | Stop and ask the user to act in `ego-browser` |

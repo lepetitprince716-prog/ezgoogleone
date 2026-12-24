@@ -1,6 +1,6 @@
 ---
 name: aistudio
-description: Drive Google AI Studio (aistudio.google.com) through ego-browser on a signed-in Google account without an API key: text runs, multi-turn chat, file/YouTube attachments, JSON schema, image generation, TTS speech, Build zip export, and local usage tracking.
+description: Drive Google AI Studio (aistudio.google.com) through ego-browser on a signed-in Google account without an API key. Covers text runs, multi-turn chat, file/YouTube attachments, JSON schema, image generation, TTS speech, Build zip export, and local usage tracking.
 ---
 
 # aistudio
@@ -37,7 +37,7 @@ aistudio close [--space <name>]
 | `0` | Success | Read `--out` / `--out-dir` |
 | `1` | Runtime failure, timeout, busy space, or DOM/network mismatch | Read `error` and `next` |
 | `2` | Bad arguments or unsupported model/thinking/voice | Fix flags from `next` |
-| `3` | AI Studio DOM changed | Run `aistudio check` and update selectors |
+| `3` | AI Studio DOM changed | Run `aistudio check` and tell the user. Do not edit the driver |
 | `4` | Quota/rate limit reached (or HTTP 429) | Check `aistudio usage` and switch model or wait |
 | `5` | Blocked by safety or recitation | Rephrase prompt |
 | `6` | Truncated at max output tokens | Raise `--max-out` |

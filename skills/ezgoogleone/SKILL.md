@@ -1,6 +1,6 @@
 ---
 name: ezgoogleone
-description: Route tasks across Google AI tools outside Antigravity: Gemini Web (chat + Deep Research), Google AI Studio Web (long-context, structured output, images, TTS, Build export), Gemini REST & Decisions API, and Google Colab GPU/TPU.
+description: Choose the right Google AI command-line tool for a task. Covers Gemini Web (chat + Deep Research), Google AI Studio Web (long-context, structured output, images, TTS, Build export), Gemini REST & Decisions API, and Google Colab GPU/TPU.
 ---
 
 # ezgoogleone
