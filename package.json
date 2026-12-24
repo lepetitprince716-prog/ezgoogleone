@@ -1,7 +1,7 @@
 {
   "name": "ezgoogleone",
   "version": "0.1.0",
-  "description": "Universal CLI toolkit and cross-agent skills for Gemini Web, Google AI Studio, Gemini API, and Google Colab",
+  "description": "Command-line tools for Gemini Web, Google AI Studio, the Gemini API and Google Colab, with skills for coding agents",
   "license": "Apache-2.0",
   "type": "module",
   "private": false,
